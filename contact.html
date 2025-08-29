@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>My Puskesmas - Contact</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+
+<body bgcolor="#eee">
+    <header>
+        <div class="left">
+            <h2 class="logo">My Puskesmas</h2>
+        </div>
+        <div class="right">
+            <nav>
+                <ul>
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+                    <li>
+                        <a href="about.html">About</a>
+                    </li>
+                    <li>
+                        <a href="layanan.html">Service</a>
+                    </li>
+                    <li>
+                        <a href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <br>
+    <br>
+
+
+    <h2>Info Kontak</h2>
+    <br>
+    <main>
+        <div class="container">
+            <div class="box-kontak">
+                <br>
+                <h3>Alamat</h3>
+                <p>Kp. Tapak serang, Ds. Lenggah Jaya, Kec. Cabang Bungin, Kab. Bekasi</p>
+                <br>
+                <br>
+                <h3>No Telepon</h3>
+                <p>08xx xxxx xxxx (Home Service)</p>
+                <p>08xx xxxx xxxx (Whats App)</p>
+                <br>
+                <br>
+                <h3>Email</h3>
+                <p>puskesmascabangbungin.id@gmail.com</p>
+                <p>puskesmas.id@gmail.com</p>
+
+                <br>
+                <br>
+
+                <h3>Jam Operasional</h3>
+                <p>Senin - Jumat : 07:00 - 22:00</p>
+                <p>Sabtu : 07:00 - 16:00</p>
+                <p>UGD : 24 Jam setiap hari</p>
+            </div>
+        </div>
+    </main>
+    <br>
+
+    <h2>Berikan Ulasan Anda</h2>
+    <br>
+    <br>
+    <main>
+        <br>
+        <section class="review-section">
+            <p>Kami sangat menghargai masukan dari masyarakat untuk meningkatkan kualitas layanan kami.</p>
+            <br>
+            <form id="reviewForm">
+                <div class="form-group">
+                    <label for="name">Nama Lengkap</label>
+                    <input type="text" id="name" class="form-control" placeholder="Masukkan nama lengkap" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Alamat Email</label>
+                    <input type="email" id="email" class="form-control" placeholder="Masukkan alamat email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Nomor Telepon</label>
+                    <input type="tel" id="phone" class="form-control" placeholder="Masukkan nomor telepon">
+                </div>
+
+                <div class="form-group">
+                    <label>Rating Layanan</label>
+                    <div class="rating">
+                        <input type="radio" id="star5" name="rating" value="5">
+                        <label for="star5">★</label>
+                        <input type="radio" id="star4" name="rating" value="4">
+                        <label for="star4">★</label>
+                        <input type="radio" id="star3" name="rating" value="3">
+                        <label for="star3">★</label>
+                        <input type="radio" id="star2" name="rating" value="2">
+                        <label for="star2">★</label>
+                        <input type="radio" id="star1" name="rating" value="1">
+                        <label for="star1">★</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Ulasan Anda</label>
+                    <textarea id="message" class="form-control"
+                        placeholder="Bagikan pengalaman Anda dengan layanan kami" required></textarea>
+                </div>
+
+                <button type="submit" class="btn">Kirim Ulasan</button>
+            </form>
+        </section>
+    </main>
+
+</body>
+
+</html>
